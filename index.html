@@ -1,1 +1,4090 @@
-<h1>Helooooo from rekha</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7eee7">
+<meta name="description" content="Pawfect Care Pet Grooming and Pet Store. Professional grooming, pet products, pet care and responsible pet adoption in Nepal.">
+<title>Pawfect Care | Pet Grooming & Pet Store</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+/* =====================================================
+   PAWFECT CARE
+   PET GROOMING AND PET STORE WEBSITE
+   ===================================================== */
+
+/* 01. ROOT VARIABLES */
+:root {
+    --cream: #fbf6ef;
+    --cream-dark: #f2e7db;
+    --brown: #4d352b;
+    --brown-light: #765448;
+    --pink: #e8b8ad;
+    --pink-light: #f5ddd5;
+    --orange: #d8895c;
+    --green: #788b68;
+    --green-light: #e4eadf;
+    --white: #ffffff;
+    --black: #24201e;
+    --gray: #77716c;
+    --border: #e9ded5;
+    --shadow: 0 12px 35px rgba(77,53,43,.09);
+    --shadow-hover: 0 20px 45px rgba(77,53,43,.16);
+    --radius: 18px;
+    --radius-large: 30px;
+    --transition: all .35s ease;
+    --font-body: 'DM Sans', sans-serif;
+    --font-heading: 'Playfair Display', serif;
+}
+
+/* 02. GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px;
+}
+
+body {
+    font-family: var(--font-body);
+    background: var(--cream);
+    color: var(--brown);
+    overflow-x: hidden;
+    line-height: 1.7;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--orange);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    color: var(--brown);
+    margin-bottom: 18px;
+}
+
+.section-description {
+    color: var(--gray);
+    max-width: 620px;
+    margin: 0 auto;
+    font-size: 15px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading .section-title {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 03. BUTTONS */
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 26px;
+    border-radius: 50px;
+    border: 1px solid transparent;
+    font-weight: 700;
+    font-size: 13px;
+    transition: var(--transition);
+}
+
+.btn-primary {
+    background: var(--brown);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--orange);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+.btn-secondary {
+    background: var(--pink-light);
+    color: var(--brown);
+}
+
+.btn-secondary:hover {
+    background: var(--pink);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border-color: var(--brown);
+    color: var(--brown);
+}
+
+.btn-outline:hover {
+    background: var(--brown);
+    color: white;
+}
+
+.btn-white {
+    background: white;
+    color: var(--brown);
+}
+
+.btn-white:hover {
+    background: var(--pink-light);
+    transform: translateY(-3px);
+}
+
+.btn-whatsapp {
+    background: #25d366;
+    color: white;
+}
+
+.btn-whatsapp:hover {
+    background: #128c50;
+    transform: translateY(-3px);
+}
+
+.btn-small {
+    padding: 10px 18px;
+    font-size: 12px;
+}
+
+/* 04. ANNOUNCEMENT BAR */
+.announcement {
+    background: var(--brown);
+    color: white;
+    text-align: center;
+    padding: 9px 15px;
+    font-size: 12px;
+    letter-spacing: .4px;
+}
+
+.announcement i {
+    color: var(--pink);
+    margin-right: 7px;
+}
+
+/* 05. NAVIGATION */
+.header {
+    background: rgba(251,246,239,.96);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 20px rgba(77,53,43,.05);
+    backdrop-filter: blur(15px);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    width: 49px;
+    height: 49px;
+    border-radius: 16px;
+    background: var(--pink-light);
+    display: grid;
+    place-items: center;
+    position: relative;
+    color: var(--brown);
+    font-size: 23px;
+}
+
+.logo-icon .scissors {
+    position: absolute;
+    font-size: 13px;
+    color: var(--orange);
+    right: -4px;
+    bottom: -3px;
+    background: white;
+    width: 23px;
+    height: 23px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+}
+
+.logo-text {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.logo-text span {
+    color: var(--orange);
+}
+
+.logo-subtitle {
+    font-family: var(--font-body);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin-top: 5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--brown-light);
+    position: relative;
+    transition: var(--transition);
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -7px;
+    left: 0;
+    background: var(--orange);
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--orange);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--brown);
+    font-size: 23px;
+}
+
+/* 06. HERO */
+.hero {
+    padding: 55px 0 75px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    width: 480px;
+    height: 480px;
+    position: absolute;
+    top: -200px;
+    right: -120px;
+    border-radius: 50%;
+    background: var(--pink-light);
+    opacity: .5;
+    z-index: -1;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.hero-content {
+    padding: 30px 0;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: var(--green-light);
+    color: var(--green);
+    padding: 9px 17px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(43px, 5.6vw, 72px);
+    line-height: 1.1;
+    margin-bottom: 23px;
+}
+
+.hero h1 span {
+    color: var(--orange);
+    font-style: italic;
+}
+
+.hero-description {
+    color: var(--gray);
+    max-width: 490px;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.hero-note {
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--gray);
+}
+
+.hero-note i {
+    color: var(--green);
+    font-size: 17px;
+}
+
+.hero-image-wrap {
+    position: relative;
+    padding: 10px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 540px;
+    object-fit: cover;
+    border-radius: 46% 46% 22px 22px;
+    box-shadow: var(--shadow);
+}
+
+.hero-floating {
+    position: absolute;
+    background: white;
+    border-radius: 17px;
+    padding: 17px 20px;
+    box-shadow: var(--shadow);
+}
+
+.hero-floating.top {
+    top: 55px;
+    left: -25px;
+}
+
+.hero-floating.bottom {
+    bottom: 55px;
+    right: -20px;
+}
+
+.hero-floating i {
+    color: var(--orange);
+    margin-right: 7px;
+}
+
+.hero-floating strong {
+    display: block;
+    font-size: 13px;
+}
+
+.hero-floating small {
+    color: var(--gray);
+    font-size: 10px;
+}
+
+/* 07. TRUST BAR */
+.trust-bar {
+    background: var(--brown);
+    padding: 25px 0;
+    color: white;
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+}
+
+.trust-item i {
+    font-size: 24px;
+    color: var(--pink);
+}
+
+.trust-item strong {
+    display: block;
+    font-size: 13px;
+}
+
+.trust-item small {
+    font-size: 10px;
+    color: #d6c4ba;
+}
+
+/* 08. ABOUT */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.about-images {
+    position: relative;
+    padding: 0 30px 30px 0;
+}
+
+.about-main-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: var(--radius-large);
+}
+
+.about-small-image {
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    bottom: 0;
+    right: 0;
+    border: 10px solid var(--cream);
+    border-radius: 25px;
+}
+
+.about-badge {
+    position: absolute;
+    top: 25px;
+    left: -20px;
+    background: var(--green);
+    color: white;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 800;
+    transform: rotate(-12deg);
+}
+
+.about-content p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.about-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 28px 0;
+}
+
+.about-list li {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.about-list i {
+    color: var(--green);
+}
+
+/* 09. SERVICES */
+.services-section {
+    background: #f5ece4;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 27px;
+    border-radius: var(--radius);
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.service-card:hover {
+    transform: translateY(-9px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--pink);
+}
+
+.service-icon {
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    background: var(--pink-light);
+    color: var(--brown);
+    font-size: 25px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+}
+
+.service-card:nth-child(2) .service-icon,
+.service-card:nth-child(5) .service-icon {
+    background: var(--green-light);
+    color: var(--green);
+}
+
+.service-card h3 {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.service-link {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--orange);
+}
+
+.service-link i {
+    margin-left: 6px;
+    transition: var(--transition);
+}
+
+.service-link:hover i {
+    transform: translateX(5px);
+}
+
+/* 10. PRODUCTS */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: var(--transition);
+    border: 1px solid var(--border);
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-hover);
+}
+
+.product-image {
+    height: 220px;
+    background: var(--cream-dark);
+    overflow: hidden;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.08);
+}
+
+.product-label {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    background: var(--green);
+    color: white;
+    padding: 5px 11px;
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-category {
+    font-size: 9px;
+    text-transform: uppercase;
+    color: var(--orange);
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    margin: 7px 0;
+}
+
+.product-info p {
+    color: var(--gray);
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.product-price {
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.product-price small {
+    display: block;
+    color: var(--gray);
+    font-size: 9px;
+    font-weight: 400;
+}
+
+.product-action {
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    border: none;
+    background: var(--pink-light);
+    color: var(--brown);
+    transition: var(--transition);
+}
+
+.product-action:hover {
+    background: var(--brown);
+    color: white;
+}
+
+/* 11. PET STORE / DOG BREEDS */
+.breed-section {
+    background: #f5ece4;
+}
+
+.breed-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    border: 1px solid var(--border);
+    background: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: var(--brown);
+    font-size: 11px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--brown);
+    color: white;
+    border-color: var(--brown);
+}
+
+.breed-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.breed-card {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: var(--transition);
+    border: 1px solid var(--border);
+}
+
+.breed-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+.breed-image {
+    height: 210px;
+    position: relative;
+    overflow: hidden;
+}
+
+.breed-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s;
+}
+
+.breed-card:hover .breed-image img {
+    transform: scale(1.08);
+}
+
+.breed-tag {
+    position: absolute;
+    top: 13px;
+    right: 13px;
+    background: rgba(255,255,255,.94);
+    color: var(--brown);
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.breed-info {
+    padding: 20px;
+}
+
+.breed-info h3 {
+    font-family: var(--font-heading);
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.breed-info p {
+    color: var(--gray);
+    font-size: 11px;
+    min-height: 52px;
+    margin-bottom: 13px;
+}
+
+.breed-price {
+    color: var(--orange);
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.breed-price small {
+    font-size: 9px;
+    color: var(--gray);
+    font-weight: 400;
+}
+
+.breed-info .btn {
+    width: 100%;
+}
+
+.breed-note {
+    background: var(--green-light);
+    color: #53664b;
+    border-radius: 15px;
+    padding: 18px 22px;
+    font-size: 12px;
+    margin-top: 35px;
+}
+
+.breed-note i {
+    margin-right: 8px;
+}
+
+/* 12. PRICING */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.price-card {
+    background: white;
+    padding: 37px 28px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    position: relative;
+    transition: var(--transition);
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+}
+
+.price-card.featured {
+    background: var(--brown);
+    color: white;
+    transform: scale(1.04);
+    border-color: var(--brown);
+}
+
+.price-card.featured:hover {
+    transform: scale(1.04) translateY(-8px);
+}
+
+.popular-label {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--orange);
+    color: white;
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.price-card h3 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    margin-bottom: 9px;
+}
+
+.price-card > p {
+    font-size: 12px;
+    color: var(--gray);
+    margin-bottom: 23px;
+}
+
+.price-card.featured > p {
+    color: #d9c9bf;
+}
+
+.price-amount {
+    font-size: 37px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.price-amount span {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.price-card ul {
+    margin: 28px 0;
+}
+
+.price-card li {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 12px;
+    margin: 15px 0;
+}
+
+.price-card li i {
+    color: var(--green);
+}
+
+.price-card.featured li i {
+    color: var(--pink);
+}
+
+.price-card .btn {
+    width: 100%;
+}
+
+.price-card.featured .btn {
+    background: var(--pink);
+    color: var(--brown);
+}
+
+/* 13. GALLERY */
+.gallery-section {
+    background: #f5ece4;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 200px;
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 17px;
+    cursor: pointer;
+}
+
+.gallery-item:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.gallery-item:nth-child(4) {
+    grid-column: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(42,28,22,.65));
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    color: white;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay span {
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* 14. BEFORE AND AFTER */
+.before-after-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.comparison-card {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.comparison-card h3 {
+    font-family: var(--font-heading);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.comparison-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.comparison-image {
+    position: relative;
+    height: 250px;
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.comparison-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.comparison-image span {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    background: white;
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+/* 15. APPOINTMENT */
+.booking-section {
+    background: var(--brown);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.booking-section::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: rgba(232,184,173,.1);
+    border-radius: 50%;
+    top: -250px;
+    right: -100px;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 65px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.booking-content .section-title {
+    color: white;
+}
+
+.booking-content p {
+    color: #d8c8bd;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.booking-feature {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    margin: 19px 0;
+}
+
+.booking-feature i {
+    color: var(--pink);
+    font-size: 20px;
+}
+
+.booking-feature span {
+    font-size: 12px;
+}
+
+.booking-form {
+    background: white;
+    padding: 37px;
+    border-radius: 25px;
+    color: var(--brown);
+    box-shadow: var(--shadow);
+}
+
+.booking-form h3 {
+    font-family: var(--font-heading);
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.booking-form > p {
+    color: var(--gray);
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    display: block;
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    background: var(--cream);
+    padding: 13px 14px;
+    border-radius: 10px;
+    outline: none;
+    font-size: 12px;
+    color: var(--brown);
+    transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px rgba(216,137,92,.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.booking-form .btn {
+    width: 100%;
+    border: none;
+}
+
+/* 16. PET CARE TIPS */
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.tip-card {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.tip-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.tip-image {
+    height: 220px;
+    overflow: hidden;
+}
+
+.tip-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s;
+}
+
+.tip-card:hover .tip-image img {
+    transform: scale(1.07);
+}
+
+.tip-content {
+    padding: 24px;
+}
+
+.tip-category {
+    color: var(--orange);
+    font-size: 9px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tip-content h3 {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    margin: 9px 0;
+}
+
+.tip-content p {
+    color: var(--gray);
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.read-more {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+/* 17. TESTIMONIALS */
+.testimonial-section {
+    background: var(--green-light);
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 30px;
+    border-radius: var(--radius);
+}
+
+.stars {
+    color: #e5a449;
+    font-size: 13px;
+    margin-bottom: 17px;
+}
+
+.testimonial-card p {
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 22px;
+}
+
+.customer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.customer-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--pink-light);
+    display: grid;
+    place-items: center;
+    color: var(--brown);
+}
+
+.customer strong {
+    display: block;
+    font-size: 12px;
+}
+
+.customer small {
+    color: var(--gray);
+    font-size: 10px;
+}
+
+/* 18. FAQ */
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-item {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    margin-bottom: 13px;
+    overflow: hidden;
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px 23px;
+    border: none;
+    background: white;
+    color: var(--brown);
+    font-weight: 700;
+    font-size: 13px;
+    text-align: left;
+}
+
+.faq-question i {
+    color: var(--orange);
+    transition: var(--transition);
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 23px 21px;
+    color: var(--gray);
+    font-size: 12px;
+}
+
+.faq-item.open .faq-question i {
+    transform: rotate(180deg);
+}
+
+/* 19. NEWSLETTER */
+.newsletter {
+    padding: 70px 0;
+    background: var(--pink-light);
+}
+
+.newsletter-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.newsletter h2 {
+    font-family: var(--font-heading);
+    font-size: 31px;
+}
+
+.newsletter p {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 430px;
+    width: 100%;
+    background: white;
+    border-radius: 50px;
+    padding: 6px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px 15px;
+    font-size: 12px;
+}
+
+/* 20. CONTACT */
+.contact-section {
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 55px;
+}
+
+.contact-info-card {
+    display: flex;
+    gap: 16px;
+    margin: 25px 0;
+}
+
+.contact-info-icon {
+    width: 48px;
+    height: 48px;
+    background: var(--pink-light);
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    color: var(--brown);
+    flex-shrink: 0;
+}
+
+.contact-info-card strong {
+    display: block;
+    font-size: 13px;
+}
+
+.contact-info-card p {
+    color: var(--gray);
+    font-size: 11px;
+}
+
+.contact-map {
+    min-height: 350px;
+    background: var(--cream-dark);
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+}
+
+/* 21. CTA */
+.final-cta {
+    padding: 85px 0;
+    text-align: center;
+    background: var(--pink-light);
+}
+
+.final-cta h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 47px);
+    margin-bottom: 15px;
+}
+
+.final-cta p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* 22. FOOTER */
+.footer {
+    background: #35251f;
+    color: white;
+    padding: 75px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 50px;
+}
+
+.footer .logo-text {
+    color: white;
+}
+
+.footer .logo-subtitle {
+    color: #c5b3a9;
+}
+
+.footer-description {
+    color: #c5b3a9;
+    font-size: 12px;
+    margin: 20px 0;
+    max-width: 290px;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-links a {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(255,255,255,.1);
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background: var(--pink);
+    color: var(--brown);
+}
+
+.footer h4 {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+.footer-links li {
+    margin: 12px 0;
+}
+
+.footer-links a {
+    color: #c5b3a9;
+    font-size: 11px;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--pink);
+    padding-left: 5px;
+}
+
+.footer-contact p {
+    color: #c5b3a9;
+    font-size: 11px;
+    margin: 13px 0;
+}
+
+.footer-contact i {
+    color: var(--pink);
+    margin-right: 8px;
+}
+
+.footer-bottom {
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,.12);
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #b5a49b;
+    font-size: 10px;
+}
+
+/* 23. FLOATING WHATSAPP */
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 1000;
+    width: 57px;
+    height: 57px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #25d366;
+    color: white;
+    font-size: 28px;
+    box-shadow: 0 8px 25px rgba(37,211,102,.3);
+    transition: var(--transition);
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* 24. BACK TO TOP */
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 95px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: var(--brown);
+    color: white;
+    z-index: 999;
+    display: none;
+    transition: var(--transition);
+}
+
+.back-to-top:hover {
+    background: var(--orange);
+}
+
+/* 25. LIGHTBOX */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(24,16,13,.92);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    border-radius: 15px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 35px;
+}
+
+/* 26. TOAST MESSAGE */
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    z-index: 4000;
+    background: var(--brown);
+    color: white;
+    padding: 15px 22px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    font-size: 12px;
+    opacity: 0;
+    transform: translateY(30px);
+    pointer-events: none;
+    transition: var(--transition);
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 27. ANIMATIONS */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate {
+    animation: fadeIn .8s ease both;
+}
+
+.floating {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* 28. RESPONSIVE TABLET */
+@media (max-width: 1050px) {
+    .nav-links {
+        gap: 17px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .products-grid,
+    .breed-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero-grid {
+        gap: 30px;
+    }
+
+    .hero-image {
+        height: 470px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 29. RESPONSIVE MOBILE */
+@media (max-width: 800px) {
+    .section {
+        padding: 75px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-actions .btn {
+        display: none;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 5%;
+        box-shadow: var(--shadow);
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height .4s ease, opacity .3s;
+    }
+
+    .nav-links.open {
+        max-height: 500px;
+        opacity: 1;
+        padding-top: 15px;
+        padding-bottom: 20px;
+    }
+
+    .nav-links a {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border);
+        font-size: 13px;
+    }
+
+    .nav-links a::after {
+        display: none;
+    }
+
+    .hero-grid,
+    .about-grid,
+    .booking-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .hero-note {
+        justify-content: center;
+    }
+
+    .hero-image-wrap {
+        max-width: 550px;
+        margin: auto;
+        width: 100%;
+    }
+
+    .hero-image {
+        height: 440px;
+    }
+
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 10px;
+    }
+
+    .about-grid {
+        gap: 45px;
+    }
+
+    .about-images {
+        max-width: 560px;
+        margin: auto;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .products-grid,
+    .breed-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: auto;
+        gap: 30px;
+    }
+
+    .price-card.featured,
+    .price-card.featured:hover {
+        transform: none;
+    }
+
+    .tips-grid,
+    .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .newsletter-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .gallery-grid {
+        grid-auto-rows: 170px;
+    }
+}
+
+/* 30. SMALL MOBILE */
+@media (max-width: 520px) {
+    .container {
+        width: 91%;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .announcement {
+        font-size: 10px;
+    }
+
+    .navbar {
+        min-height: 75px;
+    }
+
+    .nav-links {
+        top: 75px;
+    }
+
+    .logo-text {
+        font-size: 21px;
+    }
+
+    .logo-icon {
+        width: 43px;
+        height: 43px;
+    }
+
+    .hero {
+        padding-top: 35px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .hero-floating {
+        padding: 12px;
+    }
+
+    .hero-floating.top {
+        left: -5px;
+    }
+
+    .hero-floating.bottom {
+        right: -5px;
+    }
+
+    .trust-item {
+        justify-content: flex-start;
+    }
+
+    .trust-item i {
+        font-size: 20px;
+    }
+
+    .services-grid,
+    .products-grid,
+    .breed-grid,
+    .tips-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 27px;
+    }
+
+    .product-image,
+    .breed-image {
+        height: 240px;
+    }
+
+    .about-main-image {
+        height: 370px;
+    }
+
+    .about-small-image {
+        width: 135px;
+        height: 135px;
+    }
+
+    .about-list {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: 145px;
+        gap: 9px;
+    }
+
+    .gallery-item:first-child {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .gallery-item:nth-child(4) {
+        grid-column: span 2;
+    }
+
+    .before-after-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .comparison-image {
+        height: 180px;
+    }
+
+    .booking-form {
+        padding: 25px 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        border-radius: 15px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .newsletter-form .btn {
+        width: 100%;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .whatsapp-float {
+        right: 17px;
+        bottom: 17px;
+        width: 52px;
+        height: 52px;
+    }
+
+    .back-to-top {
+        right: 23px;
+        bottom: 80px;
+    }
+}
+
+/* 31. REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    <i class="fa-solid fa-paw"></i>
+    Because every pet deserves a little extra love. Welcome to Pawfect Care!
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-paw"></i>
+                <span class="scissors">
+                    <i class="fa-solid fa-scissors"></i>
+                </span>
+            </div>
+
+            <div>
+                <div class="logo-text">Paw<span>fect</span></div>
+                <div class="logo-subtitle">Grooming & Pet Store</div>
+            </div>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#products">Products</a>
+            <a href="#pets">Pets</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="#booking" class="btn btn-primary btn-small">
+                <i class="fa-regular fa-calendar-check"></i>
+                Book Now
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+    </div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="container hero-grid">
+
+        <div class="hero-content animate">
+
+            <div class="hero-label">
+                <i class="fa-solid fa-heart"></i>
+                YOUR PET'S HAPPY PLACE
+            </div>
+
+            <h1>
+                A little more love.
+                <span>A lot more wag.</span>
+            </h1>
+
+            <p class="hero-description">
+                From adorable haircuts to healthy treats and everyday essentials,
+                we make every visit special for your four-legged family members.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary">
+                    Book Grooming
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#pets" class="btn btn-secondary">
+                    Explore Pets
+                    <i class="fa-solid fa-paw"></i>
+                </a>
+            </div>
+
+            <div class="hero-note">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Gentle hands. Happy pets. Responsible pet care.</span>
+            </div>
+
+        </div>
+
+        <div class="hero-image-wrap">
+
+            <img
+                class="hero-image"
+                src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1000&q=85"
+                alt="Happy dogs enjoying their day"
+            >
+
+            <div class="hero-floating top floating">
+                <strong><i class="fa-solid fa-heart"></i> Made with love</strong>
+                <small>Every pet is family</small>
+            </div>
+
+            <div class="hero-floating bottom floating">
+                <strong><i class="fa-solid fa-scissors"></i> Professional care</strong>
+                <small>Grooming with gentleness</small>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="trust-bar">
+    <div class="container trust-grid">
+
+        <div class="trust-item">
+            <i class="fa-solid fa-paw"></i>
+            <div>
+                <strong>Pet Friendly</strong>
+                <small>Comfort comes first</small>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <i class="fa-solid fa-scissors"></i>
+            <div>
+                <strong>Expert Grooming</strong>
+                <small>Gentle grooming care</small>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <div>
+                <strong>Quality Products</strong>
+                <small>Everyday pet essentials</small>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <i class="fa-solid fa-heart"></i>
+            <div>
+                <strong>Lots of Love</strong>
+                <small>Care in every detail</small>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="container about-grid">
+
+        <div class="about-images">
+            <img
+                class="about-main-image"
+                src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=900&q=85"
+                alt="Dog receiving professional grooming"
+            >
+
+            <img
+                class="about-small-image"
+                src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=500&q=85"
+                alt="Cute happy dog"
+            >
+
+            <div class="about-badge">
+                LOVE<br>CARE<br>HAPPINESS
+            </div>
+        </div>
+
+        <div class="about-content">
+
+            <span class="section-tag">ABOUT PAWFECT CARE</span>
+
+            <h2 class="section-title">
+                More than a pet store.
+                A second home for your best friend.
+            </h2>
+
+            <p>
+                At Pawfect Care, we believe pets are not just animals;
+                they are family. Our goal is to make pet parenting
+                easier, happier and healthier.
+            </p>
+
+            <p>
+                Whether your furry friend needs a refreshing bath,
+                a stylish haircut, nutritious food or a new toy,
+                we are here to help.
+            </p>
+
+            <ul class="about-list">
+                <li><i class="fa-solid fa-check-circle"></i> Loving pet care</li>
+                <li><i class="fa-solid fa-check-circle"></i> Quality products</li>
+                <li><i class="fa-solid fa-check-circle"></i> Grooming services</li>
+                <li><i class="fa-solid fa-check-circle"></i> Pet care guidance</li>
+                <li><i class="fa-solid fa-check-circle"></i> Friendly support</li>
+                <li><i class="fa-solid fa-check-circle"></i> Responsible pet advice</li>
+            </ul>
+
+            <a href="#services" class="btn btn-primary">
+                Discover Our Services
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services-section" id="services">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">WHAT WE DO</span>
+            <h2 class="section-title">Everything Your Pet Needs</h2>
+            <p class="section-description">
+                Complete care, from nose to tail. Give your pet the
+                attention and love they deserve.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-shower"></i>
+                </div>
+                <h3>Bath & Blow Dry</h3>
+                <p>
+                    A refreshing bath with pet-friendly shampoo,
+                    gentle drying and a fresh, clean coat.
+                </p>
+                <a href="#pricing" class="service-link">
+                    View pricing <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-scissors"></i>
+                </div>
+                <h3>Haircut & Styling</h3>
+                <p>
+                    Breed-appropriate haircuts, coat trimming
+                    and adorable styling.
+                </p>
+                <a href="#pricing" class="service-link">
+                    View pricing <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-paw"></i>
+                </div>
+                <h3>Nail Trimming</h3>
+                <p>
+                    Careful nail clipping and paw maintenance
+                    to keep your pet comfortable.
+                </p>
+                <a href="#booking" class="service-link">
+                    Book service <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-ear-listen"></i>
+                </div>
+                <h3>Ear Cleaning</h3>
+                <p>
+                    Gentle external ear cleaning to maintain
+                    hygiene and help prevent buildup.
+                </p>
+                <a href="#booking" class="service-link">
+                    Book service <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-bone"></i>
+                </div>
+                <h3>Pet Nutrition</h3>
+                <p>
+                    Food recommendations, treats and nutritional
+                    essentials for different life stages.
+                </p>
+                <a href="#products" class="service-link">
+                    Shop products <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <h3>Pet Care Guidance</h3>
+                <p>
+                    Helpful advice about grooming, daily care,
+                    exercise and responsible pet parenting.
+                </p>
+                <a href="#tips" class="service-link">
+                    Read pet tips <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">OUR PET SHOP</span>
+            <h2 class="section-title">Little Things They Love</h2>
+            <p class="section-description">
+                Explore everyday essentials for your furry companions.
+            </p>
+        </div>
+
+        <div class="products-grid">
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=600&q=80" alt="Pet food">
+                    <span class="product-label">BEST SELLER</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nutrition</span>
+                    <h3>Premium Dog Food</h3>
+                    <p>Daily nutrition for happy, healthy dogs.</p>
+                    <div class="product-bottom">
+                        <div class="product-price">Rs. 1,200<small>Starting price</small></div>
+                        <button class="product-action" onclick="orderProduct('Premium Dog Food')">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=600&q=80" alt="Dog toys">
+                    <span class="product-label">POPULAR</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Toys</span>
+                    <h3>Chew Toys</h3>
+                    <p>Fun and engaging toys for playful pets.</p>
+                    <div class="product-bottom">
+                        <div class="product-price">Rs. 350<small>Starting price</small></div>
+                        <button class="product-action" onclick="orderProduct('Chew Toys')">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80" alt="Pet grooming brush">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Grooming</span>
+                    <h3>Grooming Brush</h3>
+                    <p>Keep coats neat with regular brushing.</p>
+                    <div class="product-bottom">
+                        <div class="product-price">Rs. 450<small>Starting price</small></div>
+                        <button class="product-action" onclick="orderProduct('Grooming Brush')">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=600&q=80" alt="Dog collar">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Accessories</span>
+                    <h3>Pet Collar & Leash</h3>
+                    <p>Comfortable accessories for daily walks.</p>
+                    <div class="product-bottom">
+                        <div class="product-price">Rs. 550<small>Starting price</small></div>
+                        <button class="product-action" onclick="orderProduct('Pet Collar and Leash')">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <div style="text-align:center;margin-top:35px;">
+            <a href="#contact" class="btn btn-outline">Ask About Products</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- PET BREEDS -->
+<section class="section breed-section" id="pets">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">MEET YOUR NEW BEST FRIEND</span>
+            <h2 class="section-title">Find Your Furry Companion</h2>
+            <p class="section-description">
+                Explore popular dog breeds and contact us for availability,
+                health records and responsible ownership guidance.
+            </p>
+        </div>
+
+        <div class="breed-filters">
+            <button class="filter-btn active" data-filter="all">All Breeds</button>
+            <button class="filter-btn" data-filter="family">Family Dogs</button>
+            <button class="filter-btn" data-filter="working">Working Dogs</button>
+            <button class="filter-btn" data-filter="small">Small Dogs</button>
+            <button class="filter-btn" data-filter="active">Active Dogs</button>
+        </div>
+
+        <div class="breed-grid">
+
+            <!-- GOLDEN RETRIEVER -->
+            <article class="breed-card" data-category="family active">
+                <div class="breed-image">
+                    <img src="https://images.unsplash.com/photo-1633722715463-d30f4f325e24?auto=format&fit=crop&w=700&q=85" alt="Golden Retriever">
+                    <span class="breed-tag">Family Friendly</span>
+                </div>
+                <div class="breed-info">
+                    <h3>Golden Retriever</h3>
+                    <p>Friendly, intelligent and affectionate. Needs daily exercise and regular coat care.</p>
+                    <div class="breed-price">~Rs. 12,000–28,000 <small>/ estimated</small></div>
+                    <a class="btn btn-whatsapp btn-small" href="https://wa.me/9779812345678?text=Hello%2C%20I%20am%20interested%20in%20Golden%20Retriever%20availability." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Enquire Now
+                    </a>
+                </div>
+            </article>
+
+            <!-- LABRADOR -->
+            <article class="breed-card" data-category="family active">
+                <div class="breed-image">
+                    <img src="https://images.unsplash.com/photo-1591769225440-811ad7d6eab2?auto=format&fit=crop&w=700&q=85" alt="Labrador Retriever">
+                    <span class="breed-tag">Family Friendly</span>
+                </div>
+                <div class="breed-info">
+                    <h3>Labrador Retriever</h3>
+                    <p>Outgoing, loyal and playful. A wonderful companion that needs exercise and training.</p>
+                    <div class="breed-price">~Rs. 12,000–30,000 <small>/ estimated</small></div>
+                    <a class="btn btn-whatsapp btn-small" href="https://wa.me/9779812345678?text=Hello%2C%20I%20am%20interested%20in%20Labrador%20availability." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Enquire Now
+                    </a>
+                </div>
+            </article>
+
+            <!-- GERMAN SHEPHERD -->
+            <article class="breed-card" data-category="working active">
+                <div class="breed-image">
+                    <img src="https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=700&q=85" alt="German Shepherd">
+                    <span class="breed-tag">Working Breed</span>
+                </div>
+                <div class="breed-info">
+                    <h3>German Shepherd</h3>
+                    <p>Intelligent, loyal and confident. Requires consistent training and daily activity.</p>
+                    <div class="breed-price">~Rs. 20,000–40,000 <small>/ estimated</small></div>
+                    <a class="btn btn-whatsapp btn-small" href="https://wa.me/9779812345678?text=Hello%2C%20I%20am%20interested%20in%20German%20Shepherd%20availability." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Enquire Now
+                    </a>
+                </div>
+            </article>
+
+            <!-- PITBULL -->
+            <article class="breed-card" data-category="working active">
+                <div class="breed-image">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=85" alt="Pit Bull type dog">
+                    <span class="breed-tag">Experienced Owners</span>
+                </div>
+                <div class="breed-info">
+                    <h3>Pit Bull Type</h3>
+                    <p>Strong and energetic. Needs responsible ownership, early socialisation and training.</p>
+                    <div class="breed-price">~Rs. 35,000 <small>/ indicative estimate</small></div>
+                    <a class="btn btn-whatsapp btn-small" href="https://wa.me/9779812345678?text=Hello%2C%20I%20am%20interested%20in%20Pit%20Bull%20availability%20and%20responsible%20ownership%20information." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Enquire Now
+                    </a>
+                </div>
+            </article>
+
+            <!-- PUG -->
+            <article class="breed-card" data-category="small family">
+                <div class="breed-image">
+                    <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=700&q=85" alt="Pug">
+                    <span class="breed-tag">Small Breed</span>
+                </div>
+                <div class="breed-info">
+                    <h3>Pug</h3>
+                    <p>Charming and affectionate. Needs careful heat management and attention to breathing health.</p>
+                    <div class="breed-price">~Rs. 10,000–22,000 <small>/ estimated</small></div>
+                    <a class="btn btn-whatsapp btn-small" href="https://wa.me/9779812345678?text=Hello%2C%20I%20am%20interested%20in%20Pug%20availability." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Enquire Now
+                    </a>
+                </div>
+            </article>
+
+            <!-- HUSKY -->
+            <article class="breed-card" data-category="active working">
+                <div class="breed-image">
+                    <img src="https://images.unsplash.com/photo-1605568427561-40dd23c2acea?auto=format&fit=crop&w=700&q=85" alt="Siberian Husky">
+                    <span class="breed-tag">High Energy</span>
+                </div>
+                <div class="breed-info">
+                    <h3>Siberian Husky</h3>
+                    <p>Energetic and independent. Its thick coat makes hot-weather care especially important.</p>
+                    <div class="breed-price">~Rs. 11,000–75,000 <small>/ estimated</small></div>
+                    <a class="btn btn-whatsapp btn-small" href="https://wa.me/9779812345678?text=Hello%2C%20I%20am%20interested%20in%20Siberian%20Husky%20availability." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Enquire Now
+                    </a>
+                </div>
+            </article>
+
+            <!-- TIBETAN MASTIFF -->
+            <article class="breed-card" data-category="working">
+                <div class="breed-image">
+                    <img src="https://images.unsplash.com/photo-1551717743-49959800b1f6?auto=format&fit=crop&w=700&q=85" alt="Large mastiff dog">
+                    <span class="breed-tag">Guardian Breed</span>
+                </div>
+                <div class="breed-info">
+                    <h3>Tibetan Mastiff</h3>
+                    <p>Independent and protective. Requires space, experienced handling and special coat care.</p>
+                    <div class="breed-price">~Rs. 150,000–800,000 <small>/ indicative estimate</small></div>
+                    <a class="btn btn-whatsapp btn-small" href="https://wa.me/9779812345678?text=Hello%2C%20I%20am%20interested%20in%20Tibetan%20Mastiff%20availability." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Enquire Now
+                    </a>
+                </div>
+            </article>
+
+            <!-- LOCAL DOG -->
+            <article class="breed-card" data-category="family active">
+                <div class="breed-image">
+                    <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85" alt="Happy local dog">
+                    <span class="breed-tag">Adopt Love</span>
+                </div>
+                <div class="breed-info">
+                    <h3>Local / Mixed Breed</h3>
+                    <p>Wonderful companions with unique personalities. Consider adopting a dog in need of a home.</p>
+                    <div class="breed-price">Adoption Enquiry <small>/ availability varies</small></div>
+                    <a class="btn btn-whatsapp btn-small" href="https://wa.me/9779812345678?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20dog%20adoption." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Adopt / Enquire
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="breed-note">
+            <i class="fa-solid fa-circle-info"></i>
+            <strong>Important:</strong> These are indicative puppy price ranges, not guaranteed offers or confirmed stock.
+            Prices depend on age, health, pedigree, vaccination and seller.
+            Please verify the puppy's age (at least 8 weeks), veterinary records,
+            parent health and living conditions before any purchase.
+            Never pay an advance before verifying the animal and seller.
+            Consider adoption first.
+        </div>
+
+    </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">SIMPLE & TRANSPARENT</span>
+            <h2 class="section-title">Grooming Packages</h2>
+            <p class="section-description">
+                Choose the right care package for your furry friend.
+                Final rates may vary by breed, coat and size.
+            </p>
+        </div>
+
+        <div class="pricing-grid">
+
+            <article class="price-card">
+                <h3>Fresh & Clean</h3>
+                <p>For a simple refreshing experience.</p>
+                <div class="price-amount">Rs. 800 <span>/ starting</span></div>
+
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Gentle bath</li>
+                    <li><i class="fa-solid fa-check"></i> Blow drying</li>
+                    <li><i class="fa-solid fa-check"></i> Basic brushing</li>
+                    <li><i class="fa-solid fa-check"></i> Basic coat inspection</li>
+                    <li><i class="fa-solid fa-xmark"></i> Full haircut</li>
+                </ul>
+
+                <a href="#booking" class="btn btn-outline">Choose Package</a>
+            </article>
+
+            <article class="price-card featured">
+                <span class="popular-label">MOST POPULAR</span>
+                <h3>Pawfect Style</h3>
+                <p>For a complete grooming makeover.</p>
+                <div class="price-amount">Rs. 1,500 <span>/ starting</span></div>
+
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Gentle bath</li>
+                    <li><i class="fa-solid fa-check"></i> Blow drying</li>
+                    <li><i class="fa-solid fa-check"></i> Haircut and styling</li>
+                    <li><i class="fa-solid fa-check"></i> Nail trimming</li>
+                    <li><i class="fa-solid fa-check"></i> Brushing and finishing</li>
+                </ul>
+
+                <a href="#booking" class="btn">Choose Package</a>
+            </article>
+
+            <article class="price-card">
+                <h3>Premium Care</h3>
+                <p>Extra attention from nose to tail.</p>
+                <div class="price-amount">Rs. 2,200 <span>/ starting</span></div>
+
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Complete bath</li>
+                    <li><i class="fa-solid fa-check"></i> Blow drying</li>
+                    <li><i class="fa-solid fa-check"></i> Haircut and styling</li>
+                    <li><i class="fa-solid fa-check"></i> Nail trimming</li>
+                    <li><i class="fa-solid fa-check"></i> External ear cleaning</li>
+                </ul>
+
+                <a href="#booking" class="btn btn-outline">Choose Package</a>
+            </article>
+
+        </div>
+
+        <p style="text-align:center;color:var(--gray);font-size:11px;margin-top:28px;">
+            Grooming prices are sample website prices. Confirm the actual rate before booking.
+        </p>
+
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-section" id="gallery">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">PAW-SOME MOMENTS</span>
+            <h2 class="section-title">Our Little Happy World</h2>
+            <p class="section-description">
+                Every wag, every smile and every adorable transformation matters.
+            </p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=900&q=85" alt="Dogs playing">
+                <div class="gallery-overlay"><span>Happy Friends</span></div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=700&q=85" alt="Cute dog">
+                <div class="gallery-overlay"><span>Little Smiles</span></div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=85" alt="Grooming">
+                <div class="gallery-overlay"><span>Grooming Time</span></div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1551717743-49959800b1f6?auto=format&fit=crop&w=900&q=85" alt="Dog portrait">
+                <div class="gallery-overlay"><span>Beautiful Companions</span></div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?auto=format&fit=crop&w=700&q=85" alt="Playing with a pet">
+                <div class="gallery-overlay"><span>Playtime</span></div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1544568100-847a948585b9?auto=format&fit=crop&w=700&q=85" alt="Dog outdoors">
+                <div class="gallery-overlay"><span>Outdoor Adventures</span></div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- BEFORE AFTER -->
+<section class="section" id="transformations">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">THE GROOMING MAGIC</span>
+            <h2 class="section-title">Before & After Transformations</h2>
+            <p class="section-description">
+                A little care makes a big difference. Here are examples
+                of the grooming transformations we love.
+            </p>
+        </div>
+
+        <div class="before-after-grid">
+
+            <article class="comparison-card">
+                <h3>Fresh Grooming Day</h3>
+                <div class="comparison-images">
+                    <div class="comparison-image">
+                        <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=500&q=80" alt="Dog before grooming">
+                        <span>BEFORE</span>
+                    </div>
+                    <div class="comparison-image">
+                        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=500&q=80" alt="Dog after grooming example">
+                        <span>AFTER</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="comparison-card">
+                <h3>Happy & Fluffy</h3>
+                <div class="comparison-images">
+                    <div class="comparison-image">
+                        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=500&q=80" alt="Dog before grooming example">
+                        <span>BEFORE</span>
+                    </div>
+                    <div class="comparison-image">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=500&q=80" alt="Dog after grooming example">
+                        <span>AFTER</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p style="text-align:center;color:var(--gray);font-size:10px;margin-top:18px;">
+            Illustrative gallery images. Replace these with genuine, consented customer before-and-after photographs.
+        </p>
+
+    </div>
+</section>
+
+<!-- BOOKING -->
+<section class="section booking-section" id="booking">
+    <div class="container booking-grid">
+
+        <div class="booking-content">
+
+            <span class="section-tag" style="color:var(--pink);">
+                MAKE THEIR DAY
+            </span>
+
+            <h2 class="section-title">
+                Your Pet Deserves a Pawfect Day.
+            </h2>
+
+            <p>
+                Ready for a fresh new look? Schedule a grooming
+                appointment with us. Tell us about your pet and
+                preferred time.
+            </p>
+
+            <div class="booking-feature">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Easy appointment requests</span>
+            </div>
+
+            <div class="booking-feature">
+                <i class="fa-solid fa-heart"></i>
+                <span>Personal attention for every pet</span>
+            </div>
+
+            <div class="booking-feature">
+                <i class="fa-solid fa-message"></i>
+                <span>Confirmation through WhatsApp</span>
+            </div>
+
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+
+            <h3>Book an Appointment</h3>
+            <p>Fill in the details and continue on WhatsApp.</p>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="ownerName">Your Name *</label>
+                    <input type="text" id="ownerName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ownerPhone">Phone Number *</label>
+                    <input type="tel" id="ownerPhone" placeholder="98XXXXXXXX" required pattern="[0-9+\-\s]{7,15}">
+                </div>
+
+                <div class="form-group">
+                    <label for="petName">Pet's Name *</label>
+                    <input type="text" id="petName" placeholder="Your pet's name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="petType">Pet Type *</label>
+                    <select id="petType" required>
+                        <option value="">Select pet</option>
+                        <option>Dog</option>
+                        <option>Cat</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="petBreed">Breed</label>
+                    <input type="text" id="petBreed" placeholder="e.g. Golden Retriever">
+                </div>
+
+                <div class="form-group">
+                    <label for="petAge">Pet's Age</label>
+                    <input type="text" id="petAge" placeholder="e.g. 2 years">
+                </div>
+
+                <div class="form-group">
+                    <label for="serviceType">Select Service *</label>
+                    <select id="serviceType" required>
+                        <option value="">Choose a service</option>
+                        <option>Bath & Blow Dry</option>
+                        <option>Haircut & Styling</option>
+                        <option>Nail Trimming</option>
+                        <option>Ear Cleaning</option>
+                        <option>Fresh & Clean Package</option>
+                        <option>Pawfect Style Package</option>
+                        <option>Premium Care Package</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingDate">Preferred Date *</label>
+                    <input type="date" id="bookingDate" required>
+                </div>
+
+                <div class="form-group full">
+                    <label for="bookingTime">Preferred Time</label>
+                    <select id="bookingTime">
+                        <option value="">Select preferred time</option>
+                        <option>9:00 AM - 11:00 AM</option>
+                        <option>11:00 AM - 1:00 PM</option>
+                        <option>1:00 PM - 3:00 PM</option>
+                        <option>3:00 PM - 5:00 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group full">
+                    <label for="bookingMessage">Additional Information</label>
+                    <textarea id="bookingMessage" placeholder="Tell us about your pet's needs..."></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+                Send Booking Request
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<!-- PET TIPS -->
+<section class="section" id="tips">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">A LITTLE KNOWLEDGE GOES A LONG WAY</span>
+            <h2 class="section-title">Pet Care Tips & Advice</h2>
+            <p class="section-description">
+                Simple habits that help your best friend stay happy and healthy.
+            </p>
+        </div>
+
+        <div class="tips-grid">
+
+            <article class="tip-card">
+                <div class="tip-image">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=85" alt="Dog grooming">
+                </div>
+                <div class="tip-content">
+                    <span class="tip-category">GROOMING</span>
+                    <h3>Why Regular Grooming Matters</h3>
+                    <p>
+                        Regular brushing helps remove loose fur,
+                        reduces tangles and gives you a chance
+                        to notice skin changes early.
+                    </p>
+                    <a href="#booking" class="read-more">Book grooming →</a>
+                </div>
+            </article>
+
+            <article class="tip-card">
+                <div class="tip-image">
+                    <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=85" alt="Pet food">
+                </div>
+                <div class="tip-content">
+                    <span class="tip-category">NUTRITION</span>
+                    <h3>Choose the Right Pet Food</h3>
+                    <p>
+                        Select complete and balanced food
+                        appropriate for your pet's age,
+                        size and health needs.
+                    </p>
+                    <a href="#products" class="read-more">Explore products →</a>
+                </div>
+            </article>
+
+            <article class="tip-card">
+                <div class="tip-image">
+                    <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?auto=format&fit=crop&w=700&q=85" alt="Playing with dog">
+                </div>
+                <div class="tip-content">
+                    <span class="tip-category">EXERCISE</span>
+                    <h3>Keep Your Pet Active</h3>
+                    <p>
+                        Daily walks, interactive games and
+                        appropriate exercise support physical
+                        and mental wellbeing.
+                    </p>
+                    <a href="#contact" class="read-more">Ask us for advice →</a>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonial-section" id="reviews">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">HAPPY PET PARENTS</span>
+            <h2 class="section-title">Love From Our Community</h2>
+            <p class="section-description">
+                A happy pet makes everything worthwhile.
+            </p>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <article class="testimonial-card">
+                <div class="stars">
+                    ★★★★★
+                </div>
+                <p>
+                    "My little dog deserves the best care.
+                    I love how much attention and gentleness
+                    goes into every grooming session."
+                </p>
+                <div class="customer">
+                    <div class="customer-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div>
+                        <strong>Pet Parent</strong>
+                        <small>Happy Customer</small>
+                    </div>
+                </div>
+            </article>
+
+            <article class="testimonial-card">
+                <div class="stars">
+                    ★★★★★
+                </div>
+                <p>
+                    "The products are easy to explore and
+                    the team is helpful with pet care
+                    recommendations."
+                </p>
+                <div class="customer">
+                    <div class="customer-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div>
+                        <strong>Pet Parent</strong>
+                        <small>Happy Customer</small>
+                    </div>
+                </div>
+            </article>
+
+            <article class="testimonial-card">
+                <div class="stars">
+                    ★★★★★
+                </div>
+                <p>
+                    "A lovely place for pets. The whole
+                    experience feels welcoming and
+                    comfortable."
+                </p>
+                <div class="customer">
+                    <div class="customer-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div>
+                        <strong>Pet Parent</strong>
+                        <small>Happy Customer</small>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p style="text-align:center;font-size:10px;color:var(--gray);margin-top:20px;">
+            Sample testimonial content. Replace with genuine customer reviews before publishing.
+        </p>
+
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">GOT QUESTIONS?</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I book a grooming appointment?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Fill in the appointment form on this website.
+                    It will open WhatsApp with your booking details.
+                    Your appointment is confirmed only after we respond.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Do grooming prices depend on breed?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Yes. Prices may depend on your pet's size,
+                    coat type, coat condition and requested service.
+                    Contact us for a final quotation.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I ask about dog availability?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Yes. Use the WhatsApp enquiry button on each
+                    breed card to ask about availability, health
+                    records and responsible ownership.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What should I check before buying a puppy?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Check that the puppy is at least eight weeks old.
+                    Ask for veterinary and vaccination records, meet
+                    the mother when possible, inspect living conditions
+                    and obtain an independent veterinary check.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Do you recommend pet adoption?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Absolutely. Adoption can give a deserving animal
+                    a loving home. Ask us about responsible adoption
+                    options and local rescue organisations.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I buy pet accessories through WhatsApp?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Yes. Select the shopping icon on any product card.
+                    WhatsApp will open with your product enquiry.
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+    <div class="container newsletter-inner">
+
+        <div>
+            <span class="section-tag">PAW MAIL</span>
+            <h2>Stay in the loop!</h2>
+            <p>Get pet care tips, grooming updates and special offers.</p>
+        </div>
+
+        <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary btn-small">
+                Subscribe <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </form>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">LET'S TALK PAWS</span>
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-description">
+                Have a question about grooming, products or pet availability?
+                We would love to hear from you.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div>
+                        <strong>Our Location</strong>
+                        <p>Butwal, Lumbini Province, Nepal</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <strong>Phone / WhatsApp</strong>
+                        <p>9812345678</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div>
+                        <strong>Opening Hours</strong>
+                        <p>Sunday – Friday: 9 AM – 6 PM</p>
+                        <p>Saturday: By appointment</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div>
+                        <strong>Email</strong>
+                        <p>hello@pawfectcare.com</p>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/9779812345678?text=Hello%20Pawfect%20Care%2C%20I%20would%20like%20some%20information." class="btn btn-whatsapp" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Chat With Us
+                </a>
+
+            </div>
+
+            <div class="contact-map">
+                <iframe
+                    title="Map of Butwal Nepal"
+                    src="https://maps.google.com/maps?q=Butwal%2C%20Nepal&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+    <div class="container">
+
+        <span class="section-tag">BECAUSE THEY ARE FAMILY</span>
+
+        <h2>Let's Make Every Tail Wag!</h2>
+
+        <p>
+            A happy pet. A happy home. That's the Pawfect Care promise.
+        </p>
+
+        <a href="#booking" class="btn btn-primary">
+            Book Your Pet's Visit
+            <i class="fa-solid fa-paw"></i>
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <a href="#home" class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-paw"></i>
+                        <span class="scissors">
+                            <i class="fa-solid fa-scissors"></i>
+                        </span>
+                    </div>
+                    <div>
+                        <div class="logo-text">Paw<span>fect</span></div>
+                        <div class="logo-subtitle">Grooming & Pet Store</div>
+                    </div>
+                </a>
+
+                <p class="footer-description">
+                    Making pet parenting more joyful with
+                    grooming, quality products and a whole
+                    lot of love.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/9779812345678" target="_blank" rel="noopener" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#pets">Available Breeds</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#pricing">Bath & Blow Dry</a></li>
+                    <li><a href="#pricing">Haircut & Styling</a></li>
+                    <li><a href="#pricing">Nail Trimming</a></li>
+                    <li><a href="#pricing">Premium Care</a></li>
+                    <li><a href="#tips">Pet Care Tips</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Butwal, Nepal</p>
+                <p><i class="fa-solid fa-phone"></i> 9812345678</p>
+                <p><i class="fa-solid fa-envelope"></i> hello@pawfectcare.com</p>
+                <p><i class="fa-solid fa-clock"></i> 9 AM – 6 PM</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> Pawfect Care. All rights reserved.</p>
+            <p>Made with <i class="fa-solid fa-heart" style="color:var(--pink);"></i> for pet lovers.</p>
+        </div>
+
+    </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a
+    class="whatsapp-float"
+    href="https://wa.me/9779812345678?text=Hello%20Pawfect%20Care!"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with Pawfect Care on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">
+        &times;
+    </button>
+    <img src="" alt="Gallery preview" id="lightboxImage">
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- JAVASCRIPT AND JQUERY -->
+<script>
+
+/* =====================================================
+   PAWFECT CARE WEBSITE JAVASCRIPT
+   ===================================================== */
+
+/* 01. MAIN INITIALIZATION */
+$(document).ready(function() {
+
+    initializeNavigation();
+
+    initializeSmoothScrolling();
+
+    initializeBreedFilters();
+
+    initializeFAQ();
+
+    initializeGallery();
+
+    initializeBookingForm();
+
+    initializeNewsletter();
+
+    initializeBackToTop();
+
+    initializeActiveNavigation();
+
+    initializeDatePicker();
+
+    initializeAnimations();
+
+    initializeCurrentYear();
+
+});
+
+
+/* 02. WHATSAPP CONFIGURATION */
+
+const WHATSAPP_NUMBER = "9779812345678";
+
+function openWhatsApp(message) {
+
+    const encodedMessage = encodeURIComponent(message);
+
+    const whatsappURL =
+        "https://wa.me/" +
+        WHATSAPP_NUMBER +
+        "?text=" +
+        encodedMessage;
+
+    window.open(whatsappURL, "_blank", "noopener");
+
+}
+
+
+/* 03. NAVIGATION */
+
+function initializeNavigation() {
+
+    const menuToggle = $("#menuToggle");
+
+    const navLinks = $("#navLinks");
+
+    menuToggle.on("click", function() {
+
+        navLinks.toggleClass("open");
+
+        const isOpen = navLinks.hasClass("open");
+
+        $("body").toggleClass("no-scroll", false);
+
+        if (isOpen) {
+
+            menuToggle.html('<i class="fa-solid fa-xmark"></i>');
+
+            menuToggle.attr("aria-label", "Close navigation");
+
+        } else {
+
+            menuToggle.html('<i class="fa-solid fa-bars"></i>');
+
+            menuToggle.attr("aria-label", "Open navigation");
+
+        }
+
+    });
+
+    navLinks.find("a").on("click", function() {
+
+        navLinks.removeClass("open");
+
+        menuToggle.html('<i class="fa-solid fa-bars"></i>');
+
+        menuToggle.attr("aria-label", "Open navigation");
+
+    });
+
+    $(document).on("click", function(event) {
+
+        if (
+            !$(event.target).closest("#navLinks, #menuToggle").length
+        ) {
+
+            navLinks.removeClass("open");
+
+            menuToggle.html('<i class="fa-solid fa-bars"></i>');
+
+        }
+
+    });
+
+}
+
+
+/* 04. SMOOTH SCROLLING */
+
+function initializeSmoothScrolling() {
+
+    $('a[href^="#"]').on("click", function(event) {
+
+        const target = $(this).attr("href");
+
+        if (!target || target === "#") {
+
+            return;
+
+        }
+
+        const targetElement = $(target);
+
+        if (targetElement.length) {
+
+            event.preventDefault();
+
+            $("html, body").animate({
+
+                scrollTop: targetElement.offset().top - 80
+
+            }, 700);
+
+        }
+
+    });
+
+}
+
+
+/* 05. ACTIVE NAVIGATION */
+
+function initializeActiveNavigation() {
+
+    $(window).on("scroll", function() {
+
+        let currentSection = "";
+
+        $("main section[id]").each(function() {
+
+            const sectionTop = $(this).offset().top - 150;
+
+            const sectionBottom =
+                sectionTop + $(this).outerHeight();
+
+            if (
+                $(window).scrollTop() >= sectionTop &&
+                $(window).scrollTop() < sectionBottom
+            ) {
+
+                currentSection = $(this).attr("id");
+
+            }
+
+        });
+
+        $(".nav-links a").removeClass("active");
+
+        $('.nav-links a[href="#' + currentSection + '"]')
+            .addClass("active");
+
+    });
+
+}
+
+
+/* 06. BREED FILTERS */
+
+function initializeBreedFilters() {
+
+    $(".filter-btn").on("click", function() {
+
+        $(".filter-btn").removeClass("active");
+
+        $(this).addClass("active");
+
+        const filterValue = $(this).data("filter");
+
+        $(".breed-card").each(function() {
+
+            const categories =
+                String($(this).data("category") || "").split(" ");
+
+            if (
+                filterValue === "all" ||
+                categories.includes(filterValue)
+            ) {
+
+                $(this).stop(true, true).fadeIn(350);
+
+            } else {
+
+                $(this).stop(true, true).fadeOut(200);
+
+            }
+
+        });
+
+    });
+
+}
+
+
+/* 07. FAQ ACCORDION */
+
+function initializeFAQ() {
+
+    $(".faq-question").on("click", function() {
+
+        const currentItem = $(this).closest(".faq-item");
+
+        const currentAnswer = currentItem.find(".faq-answer");
+
+        const wasOpen = currentItem.hasClass("open");
+
+        $(".faq-item").removeClass("open");
+
+        $(".faq-answer").stop(true, true).slideUp(250);
+
+        if (!wasOpen) {
+
+            currentItem.addClass("open");
+
+            currentAnswer.stop(true, true).slideDown(250);
+
+        }
+
+    });
+
+}
+
+
+/* 08. GALLERY LIGHTBOX */
+
+function initializeGallery() {
+
+    $(".gallery-item img").on("click", function() {
+
+        const imageSource = $(this).attr("src");
+
+        const imageAlt = $(this).attr("alt");
+
+        $("#lightboxImage")
+            .attr("src", imageSource)
+            .attr("alt", imageAlt);
+
+        $("#lightbox").addClass("active");
+
+        $("body").addClass("no-scroll");
+
+    });
+
+    $("#lightboxClose").on("click", closeLightbox);
+
+    $("#lightbox").on("click", function(event) {
+
+        if (event.target === this) {
+
+            closeLightbox();
+
+        }
+
+    });
+
+    $(document).on("keydown", function(event) {
+
+        if (event.key === "Escape") {
+
+            closeLightbox();
+
+        }
+
+    });
+
+}
+
+function closeLightbox() {
+
+    $("#lightbox").removeClass("active");
+
+    $("body").removeClass("no-scroll");
+
+    $("#lightboxImage").attr("src", "");
+
+}
+
+
+/* 09. PRODUCT ORDER */
+
+function orderProduct(productName) {
+
+    const message =
+        "Hello Pawfect Care! I am interested in ordering: " +
+        productName +
+        ". Please share availability, details and final price.";
+
+    openWhatsApp(message);
+
+}
+
+
+/* 10. APPOINTMENT DATE */
+
+function initializeDatePicker() {
+
+    const today = new Date();
+
+    const year = today.getFullYear();
+
+    const month = String(today.getMonth() + 1).padStart(2, "0");
+
+    const day = String(today.getDate()).padStart(2, "0");
+
+    const minimumDate = year + "-" + month + "-" + day;
+
+    $("#bookingDate").attr("min", minimumDate);
+
+}
+
+
+/* 11. APPOINTMENT BOOKING */
+
+function initializeBookingForm() {
+
+    $("#bookingForm").on("submit", function(event) {
+
+        event.preventDefault();
+
+        const ownerName =
+            $("#ownerName").val().trim();
+
+        const ownerPhone =
+            $("#ownerPhone").val().trim();
+
+        const petName =
+            $("#petName").val().trim();
+
+        const petType =
+            $("#petType").val();
+
+        const petBreed =
+            $("#petBreed").val().trim();
+
+        const petAge =
+            $("#petAge").val().trim();
+
+        const serviceType =
+            $("#serviceType").val();
+
+        const bookingDate =
+            $("#bookingDate").val();
+
+        const bookingTime =
+            $("#bookingTime").val() || "Flexible";
+
+        const bookingMessage =
+            $("#bookingMessage").val().trim();
+
+        if (
+            !ownerName ||
+            !ownerPhone ||
+            !petName ||
+            !petType ||
+            !serviceType ||
+            !bookingDate
+        ) {
+
+            showToast("Please complete all required fields.");
+
+            return;
+
+        }
+
+        const selectedDate = new Date(
+            bookingDate + "T00:00:00"
+        );
+
+        const currentDate = new Date();
+
+        currentDate.setHours(0, 0, 0, 0);
+
+        if (selectedDate < currentDate) {
+
+            showToast("Please select a valid future date.");
+
+            return;
+
+        }
+
+        let message = "PAWFECT CARE - APPOINTMENT REQUEST\n\n";
+
+        message += "Customer: " + ownerName + "\n";
+
+        message += "Phone: " + ownerPhone + "\n";
+
+        message += "Pet Name: " + petName + "\n";
+
+        message += "Pet Type: " + petType + "\n";
+
+        message += "Breed: " + (petBreed || "Not specified") + "\n";
+
+        message += "Age: " + (petAge || "Not specified") + "\n";
+
+        message += "Service: " + serviceType + "\n";
+
+        message += "Date: " + bookingDate + "\n";
+
+        message += "Preferred Time: " + bookingTime + "\n";
+
+        message += "Additional Information: " +
+            (bookingMessage || "None") + "\n\n";
+
+        message += "Please confirm availability and appointment details.";
+
+        showToast("Opening WhatsApp booking request...");
+
+        openWhatsApp(message);
+
+    });
+
+}
+
+
+/* 12. NEWSLETTER */
+
+function initializeNewsletter() {
+
+    $("#newsletterForm").on("submit", function(event) {
+
+        event.preventDefault();
+
+        const email = $("#newsletterEmail").val().trim();
+
+        if (!email) {
+
+            showToast("Please enter your email.");
+
+            return;
+
+        }
+
+        showToast("Thank you for your interest!");
+
+        $("#newsletterEmail").val("");
+
+    });
+
+}
+
+
+/* 13. BACK TO TOP */
+
+function initializeBackToTop() {
+
+    $(window).on("scroll", function() {
+
+        if ($(this).scrollTop() > 450) {
+
+            $("#backToTop").fadeIn(250);
+
+        } else {
+
+            $("#backToTop").fadeOut(250);
+
+        }
+
+    });
+
+    $("#backToTop").on("click", function() {
+
+        $("html, body").animate({
+
+            scrollTop: 0
+
+        }, 700);
+
+    });
+
+}
+
+
+/* 14. TOAST NOTIFICATION */
+
+let toastTimer;
+
+function showToast(message) {
+
+    const toast = $("#toast");
+
+    toast.text(message);
+
+    toast.addClass("show");
+
+    clearTimeout(toastTimer);
+
+    toastTimer = setTimeout(function() {
+
+        toast.removeClass("show");
+
+    }, 3000);
+
+}
+
+
+/* 15. CURRENT YEAR */
+
+function initializeCurrentYear() {
+
+    $("#currentYear").text(new Date().getFullYear());
+
+}
+
+
+/* 16. ANIMATION ON SCROLL */
+
+function initializeAnimations() {
+
+    if (!("IntersectionObserver" in window)) {
+
+        return;
+
+    }
+
+    const observer = new IntersectionObserver(function(entries) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("animate");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+
+        threshold: 0.12
+
+    });
+
+    document.querySelectorAll(
+        ".service-card, .product-card, .breed-card, .tip-card, .testimonial-card"
+    ).forEach(function(element) {
+
+        observer.observe(element);
+
+    });
+
+}
+
+
+/* 17. IMAGE FALLBACK */
+
+document.querySelectorAll("img").forEach(function(image) {
+
+    image.addEventListener("error", function() {
+
+        this.style.backgroundColor = "#f2e7db";
+
+        this.alt = "Pet image currently unavailable";
+
+    });
+
+});
+
+
+/* 18. PREVENT EMPTY WHATSAPP REQUESTS */
+
+document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        console.log("WhatsApp enquiry initiated.");
+
+    });
+
+});
+
+
+/* 19. PET CARE MESSAGE */
+
+function getPetCareMessage() {
+
+    return [
+        "Provide fresh drinking water.",
+        "Feed age-appropriate balanced food.",
+        "Keep vaccinations up to date.",
+        "Provide daily exercise and enrichment.",
+        "Brush according to coat type.",
+        "Arrange routine veterinary checkups."
+    ];
+
+}
+
+
+/* 20. DISPLAY PET CARE CONSOLE INFORMATION */
+
+console.log("Welcome to Pawfect Care!");
+
+console.log("Pet care reminders:", getPetCareMessage());
+
+
+/* 21. CONTACT FORM HELPER */
+
+function contactUs() {
+
+    openWhatsApp(
+        "Hello Pawfect Care! I would like to know more about your services."
+    );
+
+}
+
+
+/* 22. BREED ENQUIRY HELPER */
+
+function enquireBreed(breedName) {
+
+    const enquiry =
+        "Hello! I would like to know about " +
+        breedName +
+        " availability, health records and price.";
+
+    openWhatsApp(enquiry);
+
+}
+
+
+/* 23. SERVICE ENQUIRY HELPER */
+
+function enquireService(serviceName) {
+
+    const enquiry =
+        "Hello Pawfect Care! I am interested in your " +
+        serviceName +
+        " service. Please share more details.";
+
+    openWhatsApp(enquiry);
+
+}
+
+
+/* 24. MOBILE MENU ACCESSIBILITY */
+
+$(document).on("keydown", function(event) {
+
+    if (event.key === "Escape") {
+
+        $("#navLinks").removeClass("open");
+
+        $("#menuToggle").html('<i class="fa-solid fa-bars"></i>');
+
+    }
+
+});
+
+
+/* 25. END OF WEBSITE JAVASCRIPT */
+
+</script>
+
+</body>
+</html>
